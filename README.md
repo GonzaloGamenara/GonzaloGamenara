@@ -25,4 +25,4 @@ I like the part of the job that happens before the code: understanding the real 
 
 **Find me**
 
-[Portfolio](https://portafolio-blond-six.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gonzalo-gamenara-6bb130238/) · [CV (PDF)](https://portafolio-blond-six.vercel.app/cv/Gonzalo-Gamenara-CV-EN.pdf)
+[Portfolio](https://portafolio-blond-six.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gonzalo-gamenara/) · [CV (PDF)](https://portafolio-blond-six.vercel.app/cv/Gonzalo-Gamenara-CV-EN.pdf)
